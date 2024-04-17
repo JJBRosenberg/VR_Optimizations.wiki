@@ -1,0 +1,63 @@
+Welcome to the VR_Optimizations wiki!
+Welcome to the AdvancedToolsVRProject wiki!
+
+I am testing various optimizations in VR. I have created various tools for the tester to use during testing.
+
+# Test conditions
+
+
+I have a camera set to a move along a specific dolly path to give a standardized simulation to test various VR camera scenarios. It involves various optimizations such as using Level of detail, baked lighting and quality settings. 
+
+Hardware used. 
+
+Two laptops. One (referred to as a 'good computer') has an AMD Ryzen 9 7945HX, 32 GB of 5200mhz DDR5 RAM, RTX 4080. One (reffered to as 'bad laptop') has...
+
+Virtual Reality headset. I am using an original HTC Vive.
+
+
+
+
+
+
+# Different test Scenarios
+
+## Control Test: This test is to get the ideal image with the worst FPS. All optimizations are set to their most expensive (NOLod Tree, No Occlusion, Ultra quality)
+
+## Individual Tests: These tests are to measure the impact of one optimization to see what impact it will have.
+
+### Occlusion Camera Test: Uses the camera with Occlusion enabled.
+
+### Level Of Detail Tree Test: Tests the scene with the same of number of Trees as the control but with Non-LOD trees.
+
+### Quality Preset Test: Tests the scene with each of the quality presets from the Quality Manager.
+
+### Lighting Test: Tests the scene using baked and real-time lights. The same number of lights in the same position using the same intensity.
+
+## Combined Tests: These tests implement at least two optimizations to see how they interact with each other.
+
+### Occlusion and LOD Test: Testing Occlusion cameras and LOD trees.
+
+
+
+# Tree Manager
+
+The Tree Manager is responsible for creating and removing trees.
+
+<img width="262" alt="TreeManager" src="https://github.com/JJBRosenberg/AdvancedToolsVRProject/assets/85509521/78c7a44d-018b-429f-9029-ba4d1f2a7e23">
+
+Allows me to control how many trees I want to spawn. It will generate trees with and without Level of Detail enabled in the same positions to compare for testing.
+
+
+# Light Manager
+The Light Manager is responsible for creating, toggling, modifying, baking and removing lights. 
+<img width="424" alt="image" src="https://github.com/JJBRosenberg/AdvancedToolsVRProject/assets/85509521/9ce04fb9-29a1-4641-9647-bb41ffd1a556">
+
+# Camera Manager
+The Camera Manager is responsible for the speed and position of the camera along the dolly track during runtime
+<img width="422" alt="image" src="https://github.com/JJBRosenberg/AdvancedToolsVRProject/assets/85509521/4f0b514c-d407-4751-9df7-30d5cb00c8f9">
+
+# Quality Manager
+The Quality Manager allows you to select the quality settings in editor mode.
+<img width="422" alt="image" src="https://github.com/JJBRosenberg/AdvancedToolsVRProject/assets/85509521/0d5063c2-6641-4b74-8442-23ffbe6792ee">
+
+
