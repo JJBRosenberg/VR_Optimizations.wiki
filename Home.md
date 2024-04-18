@@ -61,3 +61,11 @@ The Quality Manager allows you to select the quality settings in editor mode.
 <img width="422" alt="image" src="https://github.com/JJBRosenberg/AdvancedToolsVRProject/assets/85509521/0d5063c2-6641-4b74-8442-23ffbe6792ee">
 
 
+Control Test.
+<img width="1096" alt="FullScaleAvg1" src="https://github.com/JJBRosenberg/VR_Optimizations/assets/85509521/a3bd9cae-6d06-40f7-b4b5-880ce5454e7f">
+<img width="1095" alt="FullScaleAvg2" src="https://github.com/JJBRosenberg/VR_Optimizations/assets/85509521/074f5efd-46fa-499e-9f09-04f53efb7cd6">
+<img width="1091" alt="FullScaleAvg3" src="https://github.com/JJBRosenberg/VR_Optimizations/assets/85509521/f71792e1-c91f-4955-8e73-0eb4a8edab09">
+
+
+
+
