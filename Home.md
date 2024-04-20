@@ -68,4 +68,8 @@ Control Test.
 
 
 
+I used SSIM to compare videos from the control test to other tests.
+
+
+
 
