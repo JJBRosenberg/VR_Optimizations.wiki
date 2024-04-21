@@ -8,10 +8,15 @@ I am testing various optimizations in VR. I have created various tools for the t
 
 I have a camera set to a move along a specific dolly path to give a standardized simulation to test various VR camera scenarios. It involves various optimizations such as using Level of detail, baked lighting and quality settings. 
 
+Two videos are taken. The reference video is used for SSIM video comparison. This is just a recording of the VR view while going through play mode (when it reaches the end play mode is programmatically ended). 
+
+The second video is the time reference video. It records the game view and profiler to see what major spikes in FPS drops correlates with in the scene.
+
+Finally, I take three screenshots of the profiler to see how it averages out too. The first screenshot is after the reference video the second screenshot is of the time reference video and the third screenshot is without any recording software using resources. 
+
 Hardware used. 
 
-Two laptops. One (referred to as a 'good computer') has an AMD Ryzen 9 7945HX, 32 GB of 5200mhz DDR5 RAM, RTX 4080. One (reffered to as 'bad laptop') has...
-
+Two laptops. One (referred to as a 'good computer') has an AMD Ryzen 9 7945HX, 32 GB of 5200mhz DDR5 RAM, RTX 4080. One (reffered to as 'bad laptop') has a gtx 1060 and i7 8750
 Virtual Reality headset. I am using an original HTC Vive.
 
 
@@ -67,8 +72,10 @@ Control Test.
 <img width="1091" alt="FullScaleAvg3" src="https://github.com/JJBRosenberg/VR_Optimizations/assets/85509521/f71792e1-c91f-4955-8e73-0eb4a8edab09">
 
 
+# Analyzing the results.
+I used SSIM to compare videos from the control test to other tests. I also used the profiler recording 2000 frames (Unity max) using the CPU and GPU profiler to see what was expensive where.
 
-I used SSIM to compare videos from the control test to other tests.
+The 'bad' laptop was unable to run recording software and Unity + VR at the same time so there are unfortunately no reference videos for these 3 tests. 
 
 
 
